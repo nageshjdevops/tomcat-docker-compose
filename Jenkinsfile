@@ -12,7 +12,7 @@ pipeline {
 
         stage('Build WAR') {
             steps {
-                sh 'mvn clean package'
+                sh '/mnt/apache-maven-3.9.16/bin/mvn clean package'
             }
         }
 
