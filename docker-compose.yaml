@@ -1,0 +1,37 @@
+services:
+
+  tomcat-dev:
+    build: .
+    container_name: tomcat-dev
+    ports:
+      - "9090:8080"
+
+  httpd-dev:
+    image: httpd
+    container_name: httpd-dev
+    ports:
+      - "8081:80"
+
+  tomcat-qa:
+    build: .
+    container_name: tomcat-qa
+    ports:
+      - "9091:8080"
+
+  httpd-qa:
+    image: httpd
+    container_name: httpd-qa
+    ports:
+      - "8082:80"
+
+  tomcat-prod:
+    build: .
+    container_name: tomcat-prod
+    ports:
+      - "9092:8080"
+
+  httpd-prod:
+    image: httpd
+    container_name: httpd-prod
+    ports:
+      - "8083:80"
